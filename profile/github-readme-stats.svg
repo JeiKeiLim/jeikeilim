@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jongkuk Lim&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 404, Total Commits  (last year) : 1153, Total PRs: 258, Total Issues: 42, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 404, Total Commits  (last year) : 1154, Total PRs: 258, Total Issues: 42, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 36.62823867917375;
+        stroke-dashoffset: 36.623496021254404;
       }
     }
   
